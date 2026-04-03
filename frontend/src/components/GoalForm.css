@@ -1,0 +1,112 @@
+/* This replaces your 'first-section' inline style */
+.first-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex: 1; /* Takes up half the space */
+    max-width: 400px;
+}
+
+.custom-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.custom-input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.calculate-btn {
+    padding: 14px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.form-illustration {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Mobile fix */
+@media (max-width: 768px) {
+    .first-section {
+        flex-direction: column-reverse;
+    }
+}
+
+/* 1. The Container */
+.first-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    width: 100%; /* Ensure it fills the card */
+    box-sizing: border-box;
+}
+
+/* 2. THE FORM: Force it to be larger */
+.form-section {
+    flex: 1.5;           /* Higher number = Takes more space */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 300px;    /* Prevents it from getting too small */
+}
+
+/* 3. THE IMAGE CONTAINER: Keep it contained */
+.image-section {
+    flex: 1;             /* Lower number = Takes less space */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;    /* Prevents image from "leaking" out */
+}
+
+/* 4. THE IMAGE: Make it responsive */
+.form-illustration {
+    width: 100%;         /* Fill the image-section only */
+    max-width: 350px;    /* Don't let it grow huge */
+    height: auto;        /* Keep proportions perfect */
+    object-fit: contain;
+}
+
+/* Mobile Fix */
+@media (max-width: 800px) {
+    .first-section {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .form-section {
+        width: 100%;
+    }
+}

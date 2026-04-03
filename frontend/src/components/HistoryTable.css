@@ -1,0 +1,76 @@
+.table-wrapper {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse; /* Essential for clean lines */
+    font-family: 'Inter', sans-serif;
+}
+
+.styled-table th {
+    text-align: left;
+    padding: 12px 15px;
+    background-color: #f8fafc; /* Very light gray header */
+    color: #64748b;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid #edf2f7;
+}
+
+.styled-table td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #1e293b;
+    font-size: 15px;
+}
+
+/* Zebra striping for easy reading */
+.styled-table tr:nth-child(even) {
+    background-color: #fcfdfe;
+}
+
+/* Hover effect so you know which row you are looking at */
+.styled-table tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* Status Styling */
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.status-possible {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.status-impossible {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Center both headers and data cells */
+.styled-table th, 
+.styled-table td {
+    text-align: center; 
+    padding: 12px 15px;
+}
+
+/* Ensure the status badge stays centered and consistent */
+.status-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    min-width: 110px; /* Keeps "Possible" and "Not Possible" the same width */
+}
